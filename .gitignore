@@ -1,6 +1,6 @@
 build/
 DerivedData/
-*.xcuserstate
+*.xcuserdata
 *.moved-aside
 *.ipa
 *.dSYM.zip
